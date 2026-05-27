@@ -1,0 +1,4 @@
+test_results.db
+__pycache__/
+*.pyc
+.env
